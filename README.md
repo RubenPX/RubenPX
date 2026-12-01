@@ -1,4 +1,4 @@
-![imagen](https://github.com/user-attachments/assets/98090b35-1de5-4fb2-a899-a74439925a7a)
+![imagen](https://gist.github.com/RubenPX/dc8d222609276fd55cc3bb20f8ca38c4)
 
 
 
